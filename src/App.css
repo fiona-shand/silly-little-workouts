@@ -1,0 +1,303 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #fce4ec;
+  font-family: 'Nunito', sans-serif;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.app {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* CARD */
+.card {
+  background: #fff9fb;
+  border: 3px solid #f48fb1;
+  border-radius: 20px;
+  padding: 28px 32px;
+  box-shadow: 0 6px 24px rgba(244,143,177,0.18);
+}
+
+/* TITLE */
+.title {
+  font-family: 'Fredoka One', cursive;
+  font-size: 2.4rem;
+  color: #e05c8a;
+  text-align: center;
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+
+.title span {
+  color: #ffd700;
+  -webkit-text-stroke: 1.5px #e6b800;
+}
+
+.tagline {
+  text-align: center;
+  font-size: 0.78rem;
+  color: #c06090;
+  margin-bottom: 20px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* META ROW */
+.meta-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.meta-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-width: 120px;
+}
+
+.meta-field label {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #e05c8a;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.meta-field input {
+  border: 2px solid #f8bbd0;
+  border-radius: 10px;
+  padding: 6px 10px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #444;
+  background: #fff;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.meta-field input:focus {
+  border-color: #e05c8a;
+}
+
+/* STAR CHART */
+.chart-header {
+  display: grid;
+  grid-template-columns: 60px 1fr auto;
+  align-items: center;
+  margin-bottom: 8px;
+  padding: 0 4px;
+}
+
+.chart-header span {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #e05c8a;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.chart-header .col-complete {
+  text-align: center;
+  width: 70px;
+}
+
+.week-row {
+  display: grid;
+  grid-template-columns: 60px 1fr auto;
+  align-items: center;
+  margin-bottom: 10px;
+  gap: 8px;
+}
+
+.week-label {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #c06090;
+}
+
+.stars-row {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.star-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.9rem;
+  padding: 0;
+  line-height: 1;
+  transition: transform 0.15s;
+  filter: drop-shadow(0 1px 2px rgba(0,0,0,0.08));
+}
+
+.star-btn:hover {
+  transform: scale(1.2);
+}
+
+.star-btn.filled {
+  animation: pop 0.2s ease;
+}
+
+@keyframes pop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.35); }
+  100% { transform: scale(1); }
+}
+
+.week-check {
+  width: 70px;
+  text-align: center;
+  font-size: 1.4rem;
+}
+
+/* DIVIDER */
+.divider {
+  border: none;
+  border-top: 2px dashed #f8bbd0;
+  margin: 20px 0;
+}
+
+/* BOTTOM SECTION */
+.bottom-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.bottom-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bottom-field label {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #e05c8a;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.bottom-field textarea {
+  border: 2px solid #f8bbd0;
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #444;
+  background: #fff;
+  outline: none;
+  resize: none;
+  height: 90px;
+  transition: border-color 0.2s;
+}
+
+.bottom-field textarea:focus {
+  border-color: #e05c8a;
+}
+
+/* MANTRAS */
+.mantras {
+  background: #fce4ec;
+  border-radius: 12px;
+  padding: 10px 16px;
+  text-align: center;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #c06090;
+  letter-spacing: 0.3px;
+  line-height: 1.8;
+}
+
+/* SAVE BUTTON */
+.save-btn {
+  display: block;
+  margin: 18px auto 0;
+  background: linear-gradient(135deg, #e05c8a, #f48fb1);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 12px 40px;
+  font-family: 'Fredoka One', cursive;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(224,92,138,0.35);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.save-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(224,92,138,0.45);
+}
+
+.save-btn:active {
+  transform: translateY(0);
+}
+
+.saved-msg {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #e05c8a;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* PROGRESS BAR */
+.progress-wrap {
+  margin: 16px 0 4px;
+}
+
+.progress-label {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #e05c8a;
+  margin-bottom: 6px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.progress-bar-bg {
+  background: #fce4ec;
+  border-radius: 99px;
+  height: 14px;
+  overflow: hidden;
+  border: 2px solid #f8bbd0;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #ffd700, #ffb300);
+  border-radius: 99px;
+  transition: width 0.4s ease;
+}
+
+@media (max-width: 500px) {
+  .card { padding: 18px 14px; }
+  .title { font-size: 1.8rem; }
+  .bottom-grid { grid-template-columns: 1fr; }
+  .star-btn { font-size: 1.5rem; }
+}
